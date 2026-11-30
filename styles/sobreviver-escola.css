@@ -1,30 +1,61 @@
-*{
+
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     background-color: #FFF4E8;
     font-family: 'Poppins', sans-serif;
+    width: 100%;
+    min-height: 100vh;
 }
+
+/* Conteúdo principal */
 
 main {
-   background-color: #FFF4E8;
-    padding: 30px;
+    background-color: #FFF4E8;
     width: 100%;
-    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 30px 20px;
 }
 
+.conteudo {
+    width: 100%;
+     max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* Botão voltar */
+
+.voltar {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: #5425B8;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+/* Parte inicial */
+
 .inicio {
-    display: flex;
+      display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 30px;
+    gap: 20px;
+    padding: 15px 20px;
+}
+
+.texto {
+    flex: 1;
+    min-width: 0;
 }
 
 .inicio h1 {
-    color: #8B45E8;
-    font-size: 55px;
+     color: #8B45E8;
+    font-size: 43px;
     line-height: 1;
 }
 
@@ -33,29 +64,48 @@ main {
 }
 
 .inicio p {
-    color: #5425B8;
-    font-size: 16px;
-    margin-top: 15px;
+     color: #5425B8;
+    font-size: 14px;
+    margin-top: 12px;
 }
 
 .ilustracao {
-     width: 55%;
+    width: 55%;
+    flex-shrink: 0;
 }
 
 .ilustracao img {
     width: 100%;
+    height: auto;
+    display: block;
 }
 
+/* Botão dicas */
+
+.botao {
+    display: block;
+    background-color: #5425B8;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 13px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Cards */
 
 .cards {
     display: flex;
     gap: 20px;
     margin-top: 40px;
-     flex-wrap: wrap;
+    flex-wrap: wrap;
 }
 
 .card {
-    flex: 1;
+    flex: 1 1 220px;
     padding: 20px;
     border-radius: 18px;
     color: white;
@@ -77,6 +127,8 @@ main {
     line-height: 1.4;
 }
 
+/* Cores dos cards */
+
 .roxo {
     background-color: #5425B8;
 }
@@ -93,6 +145,7 @@ main {
     background-color: #FFC83D;
 }
 
+/* Dica do dia */
 
 .dica {
     background-color: #FFC83D;
@@ -105,10 +158,6 @@ main {
     margin-top: 20px;
 }
 
-.dica i {
-    font-size: 35px;
-}
-
 .dica h3 {
     font-size: 17px;
     margin-bottom: 3px;
@@ -118,33 +167,80 @@ main {
     font-size: 14px;
 }
 
-.botao {
- display: block;
-    background-color: #5425B8;
-    color: white;
-    text-decoration: none;
-    text-align: center;
-    padding: 13px;
-    border-radius: 15px;
-    font-size: 22px;
-    font-weight: bold;
-    margin-top: 10px;
-}
+/* Círculo decorativo */
 
- .voltar{
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    color: #5425B8;
-    font-size: 25px;
-    text-decoration: none; 
- }
-
- .circulo {
+.circulo {
     background-color: #5425B8;
     width: 38px;
     height: 38px;
     border-radius: 50%;
     flex-shrink: 0;
 }
-   
+
+/* Responsividade para telas médias */
+
+/* media serve para adaptar o site a varios tipos de tela*/
+
+@media (max-width: 900px) { /*aqui ele diminui fontes e ajusta a ilustração em telas médias*/
+
+    .inicio {
+        padding: 20px 10px;
+    }
+
+    .inicio h1 {
+        font-size: 42px;
+    }
+
+    .inicio p {
+        font-size: 14px;
+    }
+
+    .ilustracao {
+        width: 48%;
+    }
+
+}
+
+/* Responsividade para telas menores */
+
+@media (max-width: 600px) { /*aqui ele coloca a imagem em baixo do texto, centraliza o conteúdo e organiza os cards em coluna no celular*/
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    .inicio p {
+        font-size: 13px;
+    }
+
+    .inicio p br {
+        display: none;
+    }
+
+    .ilustracao {
+        width: 100%;
+    }
+
+    .botao {
+        font-size: 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+}
