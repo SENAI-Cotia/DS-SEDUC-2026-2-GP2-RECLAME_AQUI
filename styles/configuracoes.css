@@ -284,3 +284,9 @@ header {
     transform: translateX(290px);
 
 }
+
+.sair a{
+    color:#FF7139 ;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+}

@@ -10,125 +10,140 @@
 
     <link rel="stylesheet" href="../styles/sobreviver-escola.css">
 
-    <script src="https://kit.fontawesome.com/afb61c2ede.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <main>
+    <main class="pagina">
 
-        <div class="conteudo">
+        <!-- PARTE SUPERIOR -->
+        <section class="apresentacao">
+
+            <div class="texto-apresentacao">
+
+                <h1>
+                    Como<br>
+                    Sobreviver<br>
+                    <span>à escola?</span>
+                </h1>
+
+                <p>
+                    Dicas simples, ideias reais e um pouco de humor para
+                    passar por esta fase!
+                </p>
+
+                <a href="#dicas" class="botao">
+                    Ver dicas
+                </a>
+
+            </div>
+
+            <div class="imagem-apresentacao">
+                <img src="../img/escola.png" alt="Alunos estudando">
+            </div>
 
             <a href="manual-sobrevivencia.html" class="voltar">
                 <i class="fa-solid fa-reply"></i>
             </a>
 
-            <div class="inicio">
+        </section>
 
-                <div class="texto">
 
-                    <h1>
-                        Como<br>
-                        Sobreviver<br>
-                        <span>à escola?</span>
-                    </h1>
+        <!-- CARDS -->
+        <section class="cards" id="dicas">
 
-                    <p>
-                        "Entre provas, trabalhos e desafios, sobreviver à escola é transformar cada dia <br>
-                        em uma nova oportunidade de aprender, crescer e colecionar histórias!"
-                    </p>
+            <article class="card provas">
 
-                    <a href="#dicas" class="botao">Dicas</a>
+                <i class="fa-solid fa-mobile-screen-button"></i>
 
-                </div>
+                <h2>Provas</h2>
 
-                <div class="ilustracao">
-                    <img src="../img/escola.png" alt="Alunos estudando">
-                </div>
+                <p>
+                    Prova não é um monstro, é só uma matéria que pediu
+                    pra você aparecer. Comece a estudar uns dias antes,
+                    em pedacinhos de 25 minutos, com pausa no meio.
+                    Na véspera, dormir direito: cérebro cansado é o
+                    pior colega de prova.
+                </p>
 
+            </article>
+
+
+            <article class="card intervalos">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <h2>Intervalos</h2>
+
+                <p>
+                    Quinze minutos de liberdade, aproveite bem.
+                    Com alguma coisa de verdade, beba água e levanta
+                    da cadeira. Se não tem turma ainda, tudo bem:
+                    sentar perto de alguém que parece gente boa e
+                    puxar assunto sobre qualquer coisa já resolve.
+                </p>
+
+            </article>
+
+
+            <article class="card trabalhos">
+
+                <i class="fa-solid fa-briefcase"></i>
+
+                <h2>Trabalhos</h2>
+
+                <p>
+                    O segredo é começar pequeno. Abre o arquivo,
+                    escreve o título e pronto: o pior já passou.
+                    Quebra o trabalho em partes e marca um prazo
+                    pra cada uma, tipo "hoje só a introdução".
+                </p>
+
+            </article>
+
+
+            <article class="card amizades">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2>Amizades</h2>
+
+                <p>
+                    Amizade boa não precisa de esforço pra ser alguém
+                    que você não é. Seja você, seja legal e gentil
+                    e apareça: um "oi", um elogio sincero, um
+                    "quer fazer o trabalho comigo?" abrem muitas
+                    portas. Nem todo mundo vai virar seu melhor
+                    amigo, e está tudo bem.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- DICA DO DIA -->
+        <section class="dica">
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            <div>
+                <h2>Dica do dia</h2>
+
+                <p>
+                    Durma bem antes da prova; revisar cansado não dá bom.
+                </p>
             </div>
 
-            <section class="cards" id="dicas">
-
-                <div class="card roxo">
-
-                    <i class="fa-solid fa-mobile-screen-button"></i>
-
-                    <h2>Provas</h2>
-
-                    <p>
-                        Prova não é um monstro, é só uma matéria que pediu
-                        pra você aparecer. Comece a estudar uns dias antes,
-                        em pedacinhos de 25 minutos, com pausa no meio.
-                        Na véspera, dormir é prioridade!
-                    </p>
-
-                </div>
-
-                <div class="card roxo-claro">
-
-                    <i class="fa-regular fa-clock"></i>
-
-                    <h2>Intervalos</h2>
-
-                    <p>
-                        Quinze minutos de liberdade, aproveite bem.
-                        Converse com seus amigos, descanse e aproveite
-                        esse tempinho para relaxar antes da próxima aula.
-                    </p>
-
-                </div>
-
-                <div class="card laranja">
-
-                    <i class="fa-solid fa-briefcase"></i>
-
-                    <h2>Trabalhos</h2>
-
-                    <p>
-                        O segredo é começar pequeno. Abre o arquivo,
-                        escreve o título e pronto: o pior já passou.
-                        Quebra o trabalho em partes e marque um prazo
-                        para cada etapa.
-                    </p>
-
-                </div>
-
-                <div class="card amarelo">
-
-                    <i class="fa-solid fa-user-group"></i>
-
-                    <h2>Amizades</h2>
-
-                    <p>
-                        Amizade boa não precisa de esforço para ser
-                        alguém que você não é. Seja você mesmo,
-                        respeite os outros e aproveite os bons momentos.
-                    </p>
-
-                </div>
-
-            </section>
-
-            <section class="dica">
-
-                <div class="circulo"></div>
-
-                <div>
-                    <h3>Dica do dia</h3>
-
-                    <p>
-                        Durma bem antes da prova; revisar cansado não dá bom!
-                    </p>
-                </div>
-
-            </section>
-
-        </div>
+        </section>
 
     </main>
 
