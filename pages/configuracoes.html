@@ -3,26 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Configurações</title>
+    <title>Coonfigurações</title>
     <link rel="stylesheet" href="../styles/configuracoes.css">
-     <script src="https://kit.fontawesome.com/afb61c2ede.js" crossorigin="anonymous"></script>
-    <style>
+    <script src="https://kit.fontawesome.com/870e23b194.js" crossorigin="anonymous"></script>
+    
+     <style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pinyon+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 </style>
 </head>
-<body>
-  
-    <header>
+<body> 
+    <section class="contentHeader">
+        <header>
             <div class="logo">
-                <img src="../img/logo.png" alt="">
-            </div> 
+                        <img src="../img/logo.png" alt="">
+                    </div> 
 
-            <nav class="nav-header">
-        <a href="#">🔔</a>
-        <a href="#">Meu perfil</a>
-    </nav>
-    
+                    <nav class="nav-header">
+                <a href="#">🔔</a>
+                <a href="#">Meu perfil</a>
+            </nav>
         </header>
+    </section>
     
     <div class="pagina">
 
@@ -67,7 +68,7 @@
             Meu perfil
         </a>
 
-        <a href="#" class="gear">
+        <a href="#" class="ativo">
             <i class="fa-solid fa-gear"></i>
             Configurações
         </a>
@@ -80,91 +81,74 @@
 
 </div>
 
-    </div>
+       
+    <div class="conteudo">
 
-    <main class="configuracoes">
+        
 
-        <div class="titulo-config">
-
-    <div class="linha-titulo">
-        <div>
-            <h1>Configurações</h1>
-            <p>Personalize sua conta e gerencie suas preferências</p>
+    <main >
+        <div class="config">
+            <h2>Configurações</h2>
+          <p> Personalize sua conta e gerencie suas preferências </p>  
         </div>
 
-        <a href="#" class="voltar">
-            <i class="fa-solid fa-reply"></i>
-        </a>
+        <div class="cards">
+            
+        <div class="card">
+            <a href="#"></a>
+         <i class="fa-solid fa-user"></i>
+         <h2>Dados pessoais</h2>
+         <p>Altere o nome, e-mail e informações</p>   
+         <i class="fa-solid fa-circle-arrow-right"></i>                                                                                                                                                                                                                                                                  
+        </div>
+
+        <div class="card">
+            <a href="#"></a>
+        <i class="fa-solid fa-unlock"></i>
+        <h2>Segurança</h2>
+        <p>Altere sua senha e proteja sua conta</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+        </div>
+
+        <div class="card">
+            <a href="#"></a>
+            <i class="fa-solid fa-shield-halved"></i>
+            <h2>Privacidade</h2>
+            <p>Controle quem vizualiza suas publicações</p>
+            <i class="fa-solid fa-circle-arrow-right"></i>
+        </div>
+
+    <div class="card">
+        <a href="#"></a>
+        <i class="fa-solid fa-bell"></i>
+        <h2>Notificações</h2>
+        <p>Escolha seus avisos</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
     </div>
 
-</div>
+    <div class="card">
+        <a href="#"></a>
+        <i class="fa-solid fa-palette"></i>
+        <h2>Aparência</h2>
+        <p>Personalize sua experiência visual</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+    </div>
 
+    <div class="card">
+        <a href="#"></a>
+        <i class="fa-solid fa-ban"></i>
+        <h2>Úsuarios bloqueados</h2>
+        <p>Gerencie seus bloqueados</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+    </div>
+        </div>
 
-    <section class="lista-config">
+        <div class="sair">
+            <a href="#">Sair da conta</a>
+        </div>
+    </main>
 
-        <a href="confg.dados-pessoais.html" class="item-config">
-            <i class="fa-solid fa-user"></i>
-            <div class="texto-config">
-                <h3>Dados pessoais</h3>
-                <p>Altere o nome, e-mail e informações</p>
-            </div>
-            <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-        <a href="config.seguranca.html" class="item-config">
-            <i class="fa-solid fa-lock"></i>
-            <div class="texto-config">
-                <h3>Segurança</h3>
-                <p>Altere sua senha e proteja sua conta</p>
-            </div>
-            <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-        <a href="config.privacidade.html" class="item-config">
-            <i class="fa-solid fa-shield-halved"></i>
-            <div class="texto-config">
-                <h3>Privacidade</h3>
-                <p>Controle quem visualiza suas publicações</p>
-            </div>
-            <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-        <a href="config.notificacoes.html" class="item-config">
-            <i class="fa-solid fa-bell"></i>
-            <div class="texto-config">
-                <h3>Notificações</h3>
-                <p>Escolha seus avisos</p>
-            </div>
-             <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-        <a href="config.aparencia.html" class="item-config">
-            <i class="fa-solid fa-palette"></i>
-            <div class="texto-config">
-                <h3>Aparência</h3>
-                <p>Personalize sua experiência visual</p>
-            </div>
-            <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-        <a href="#" class="item-config">
-            <i class="fa-solid fa-ban"></i>
-            <div class="texto-config">
-                <h3>Usuários bloqueados</h3>
-                <p>Gerencie seus bloqueados</p>
-            </div>
-            <i class="fa-solid fa-circle-arrow-right seta"></i>
-        </a>
-
-    </section>
-
-     <div class="sair">
-        <a href="#" class="sair-conta">Sair da conta</a> 
-     </div>
-   
-
-</main>
-</body>
-</html>
+    </div>
+    </div>
 </body>
 </html>
