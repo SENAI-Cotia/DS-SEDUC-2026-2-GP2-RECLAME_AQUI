@@ -1,10 +1,10 @@
 * {
     margin: 0;
     padding: 0;
-<<<<<<< HEAD
 }
 
-.contentHeader {
+.Header {
+    max-width: 100%;
     background: #fff;
 }   
 
@@ -28,8 +28,9 @@ header {
 
 .logo {
     display: flex;
-    align-items: center;
+    justify-content: center;
     width: 100%;
+    padding-right: 150px ;
 }
 
 .logo img {
@@ -68,7 +69,8 @@ header h3 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 30px;
+    margin: 30px 0px 30px 0px;
+    padding: 0px 500px 0px 450px ;
 }
 
 .titulo h2 {
@@ -80,6 +82,7 @@ header h3 {
 }
 
 .pesquisar {
+    max-width: 500px;
     background-color: #FFC83D;
     color: #5425B8;
     border: none;
@@ -96,6 +99,9 @@ section {
     margin: 0 auto;  
     max-width: 1000px; 
     width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap-reverse;
 }
 
 .card {
@@ -104,7 +110,7 @@ section {
     gap: 18px;
     padding: 20px;
     border-radius: 10px;
-    width: 900px;
+    width: 300px;
     margin-right: 100px;
     margin-bottom: 20px;
 
@@ -140,110 +146,11 @@ section {
     padding: 12px 35px;
     border-radius: 25px;
     font-size: 16px;
-=======
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #292725;
-    font-family: Arial, sans-serif;
-}
-
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 40px auto;
-    background-color: #f5eadb;
-    padding: 30px;
-    border-radius: 5px;
-}
-
-/* Cabeçalho */
-
-.cabecalho {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 45px;
-}
-
-.cabecalho h2 {
-    color: #68518f;
-    font-size: 22px;
-}
-
-/* Título */
-
-.titulo {
-    color: #8b69a8;
-    font-size: 25px;
-    margin-bottom: 25px;
-}
-
-/* Categorias */
-
-.categorias {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 30px;
-}
-
-.categoria {
-    background-color: #eee9e9;
-    padding: 20px;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.categoria i {
-    color: #9272bd;
-    font-size: 35px;
-}
-
-.categoria h3 {
-    color: #8062a6;
-    font-size: 21px;
-    margin-bottom: 8px;
-}
-
-.categoria p {
-    color: #806c9c;
-    font-size: 14px;
-}
-
-/* Botões */
-
-.botoes {
-    display: flex;
-    justify-content: flex-end;
-    gap: 15px;
-    margin-top: 50px;
-}
-
-.voltar {
-    background-color: #d66c61;
-    color: white;
-}
-
-.concluir {
-    background-color: #eab943;
-    color: #59427c;
-}
-
-button {
-    border: none;
-    padding: 13px 35px;
-    border-radius: 25px;
-    font-size: 17px;
->>>>>>> acec52e1ea379837528b1f135c32ba4e49e3711d
     font-weight: bold;
     cursor: pointer;
 }
 
 .voltar {
-<<<<<<< HEAD
     background-color: #FF7139;
     color: white;
 }
@@ -275,33 +182,3 @@ button {
 
 
 
-=======
-    background-color: #d66c61;
-    color: white;
-}
-
-.voltar:hover {
-    background-color: #b94f48;
-}
-
-.concluir {
-    background-color: #eab943;
-    color: #59427c;
-    transition: 0.3s;
-}
-
-.concluir:hover {
-    background-color: #d49c25;
-    color: white;
-}
-
-.pesquisar {
-    transition: 0.3s;
-    cursor: pointer;
-}
-
-.pesquisar:hover {
-    background-color: #441866;
-    box-shadow: 0px 4px 10px #00000020;
-}
->>>>>>> acec52e1ea379837528b1f135c32ba4e49e3711d
