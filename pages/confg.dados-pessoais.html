@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados pessoais</title>
+    <link rel="stylesheet" href="../styles/config-dados-pessoas.css">
+    <script src="https://kit.fontawesome.com/afb61c2ede.js" crossorigin="anonymous"></script>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pinyon+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+
+   
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <img src="../img/logo.png" alt="Reclame Aqui da Vida">
+        </div>
+
+        <div class="perfil">
+            <span>🔔Meu perfil</span>
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="principal">
+
+        <!-- BOTÃO VOLTAR -->
+
+        <a href="configuracoes.html" class="voltar">
+            <i class="fa-solid fa-reply"></i>
+        </a>
+
+
+        <!-- QUADRO DE DADOS -->
+
+        <section class="dados">
+
+            <div class="titulo">
+                <h1>Dados pessoais</h1>
+                <p>Consulte e atualize suas informações pessoais.</p>
+            </div>
+
+
+            <!-- FOTO DE PERFIL -->
+
+            <section class="foto">
+
+                <div class="icone-perfil">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+                <h2>Foto de perfil</h2>
+
+                <p>Atualize sua identificação no site.</p>
+
+                <label for="foto-usuario" class="botao-foto">
+                    Alterar foto
+                </label>
+
+                <input type="file" id="foto-usuario" accept="image/*">
+
+            </section>
+
+
+            <!-- INFORMAÇÕES DA CONTA -->
+
+            <section class="informacoes">
+
+                <h2>Informações da conta</h2>
+
+                <form>
+
+                    <div class="campo">
+
+                        <label for="nome">Nome completo</label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            placeholder="Seu nome">
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="email">E-mail</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="seuemail@email.com">
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="nascimento">Data de nascimento</label>
+
+                        <input
+                            type="text"
+                            id="nascimento"
+                            placeholder="DD/MM/AAAA">
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="usuario">Nome de usuário</label>
+
+                        <input
+                            type="text"
+                            id="usuario"
+                            placeholder="@usuario">
+
+                    </div>
+
+
+                    <button type="submit" class="salvar">
+                        Salvar alterações
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- AVISO DE SEGURANÇA -->
+
+            <section class="aviso">
+
+                <div class="aviso-titulo">
+                    <i class="fa-regular fa-shield"></i>
+                    <strong>Seus dados são importantes!</strong>
+                </div>
+
+                <p>
+                    Mantenha suas informações atualizadas e cuide da segurança da sua conta.
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
