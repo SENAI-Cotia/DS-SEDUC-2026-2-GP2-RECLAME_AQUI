@@ -1,153 +1,204 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hall</title>
-    <script src="https://kit.fontawesome.com/870e23b194.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="../styles/inicial.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amizades - Reclame Aqui </title>
+  <script src="https://kit.fontawesome.com/870e23b194.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../styles/inicial.css">
 </head>
-<body> 
-    <section class="contentHeader">
-        <header>
-            <div class="logo">
-                        <img src="../img/logo-removebg-preview.png" alt="">
-                    </div> 
+<body>
 
-                    <nav class="nav-header">
-                <a href="#">🔔</a>
-                <a href="#">Meu perfil</a>
-            </nav>
-        </header>
-    </section>
-    
-    <div class="pagina">
+  <!-- TOPO -->
+  <section class="contentHeader">
+    <header>
+      <div class="logo">
+        <img src="../img/logo-removebg-preview.png" alt="">
+      </div>
+
+      <nav class="nav-header">
+        <a href="#">🔔</a>
+        <a href="#">Meu perfil</a>
+      </nav>
+    </header>
+  </section>
+
+  <div class="pagina">
 
     <input type="checkbox" id="menu-hamburguer">
 
-<label for="menu-hamburguer" class="btn-menu">
-    <i class="fa-solid fa-bars"></i>
-</label>
- 
- <div class="menu">
+    <label for="menu-hamburguer" class="btn-menu">
+      <i class="fa-solid fa-bars"></i>
+    </label>
 
-    <div class="usuario">
+    <!-- MENU LATERAL -->
+    <div class="menu">
+
+      <div class="usuario">
         <h3>
-            <i class="fa-solid fa-face-smile"></i>
-            Olá, usuário!
+          <i class="fa-solid fa-face-smile"></i>
+          Olá, usuário!
         </h3>
+      </div>
+
+      <nav>
+        <a href="#">
+          <i class="fa-solid fa-house"></i>
+          Início
+        </a>
+
+        <a href="#">
+          <i class="fa-solid fa-circle-dot"></i>
+          Feed público
+        </a>
+
+        <a href="#">
+          <i class="fa-solid fa-plus"></i>
+          Criar desabafo
+        </a>
+
+        <a href="#" class="ativo">
+          <i class="fa-solid fa-user-plus"></i>
+          Amizades
+        </a>
+
+        <a href="#">
+          <i class="fa-solid fa-user"></i>
+          Meu perfil
+        </a>
+
+        <a href="#">
+          <i class="fa-solid fa-gear"></i>
+          Configurações
+        </a>
+
+        <a href="#">
+          <i class="fa-solid fa-bullhorn"></i>
+          Sobre nós
+        </a>
+      </nav>
+
     </div>
 
-    <nav>
-        <a href="#" class="ativo">
-            <i class="fa-solid fa-house"></i>
-            Início
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-circle-dot"></i>
-            Feed público
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-plus"></i>
-            Criar desabafo
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-user-plus"></i>
-            Amizades
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-user"></i>
-            Meu perfil
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-gear"></i>
-            Configurações
-        </a>
-
-        <a href="#">
-            <i class="fa-solid fa-bullhorn"></i>
-            Sobre nós
-        </a>
-    </nav>
-
-</div>
-
-       
+    <!-- CONTEÚDO -->
     <div class="conteudo">
+      <main>
 
-        
+        <h1 class="titulo">Amizades 👥</h1>
+        <p class="subtitulo">Conheça pessoas e compartilhe experiências.</p>
 
-    <main >
-        <div class="conteudo">
-                
-            </div>
-        <h1 class="titulo">Amizades!</h1>
-        <p class="descricao">Conheça pessoas e compartilhe experiências.</p>
-
-        <div class="buscar">
-            <input type="text" placeholder="Pesquisar pessoas...">
+        <div class="busca">
+          <input type="text" placeholder="Pesquisar pessoas...">
         </div>
 
-        <h2 class="secao-titulo">talvez você conheça</h2>
+        <!-- TALVEZ VOCÊ CONHEÇA -->
+        <h2 class="secao-titulo">Talvez você conheça</h2>
 
         <div class="lista">
 
-            <div class="card">
-                <img src="../img/Avatar 3D com Cabelo Cacheado e Óculos Escuros.png" alt="Foto do usuário 1">
-                <h3>Mariana</h3>
-                <div class="detalhes">Membro do Reclame Aqui</div>
-                <button class="btn">Adicionar amizade</button>
+          <div class="card">
+            <img class="foto" src="../img/iconm.jpg" alt="">
+            <div class="info">
+              <div class="nome">Mariana</div>
+              <div class="detalhe">Membro do Reclame Aqui </div>
             </div>
+            <button class="botao">+ Adicionar</button>
+          </div>
 
-            <div class="card">
-                <img src="../img/" alt="Foto do usuário 2">
-                <h3>Pedro</h3>
-
-
-                <div class="detalhes"> Membro do Reclame Aqui </div>
-                <button class="btn">Adicionar amizade</button>
+          <div class="card">
+            <img class="foto" src="../img/eu.jpg" alt="">
+            <div class="info">
+              <div class="nome">Vinicius</div>
+              <div class="detalhe">Membro do Reclame Aqui </div>
             </div>
+            <button class="botao">+ Adicionar</button>
+          </div>
 
-            <div class="card">
-                <img src="../img/" alt="Foto do usuário 3">
-                <h3>Sofia</h3>
-                <div class="detalhes">Membro do Reclame Aqui</div>
-                <button class="btn">Adicionar amizade</button>
+          <div class="card">
+            <img class="foto" src="../img/micon.jpg" alt="">
+            <div class="info">
+              <div class="nome">Livia</div>
+              <div class="detalhe">Membro do Reclame Aqui </div>
             </div>
+            <button class="botao">+ Adicionar</button>
+          </div>
 
-            
-
-            
-            <h2 class="secao-titulo">Minhas amizades</h2>
-
-            <div class="lista">
-                <div class="card">
-                    <img src="../img/" alt="Foto do usuário 4">
-                    <h3>Lucas</h3>
-                    <div class="detalhes">Membro do Reclame Aqui</div>
-                    <button class="btn">Remover amizade</button>
-                </div>
-
-                <div class="card">
-                    <img src="../img/" alt="Foto do usuário 5">
-                    <h3>Ana</h3>
-                    <div class="detalhes">Membro do Reclame Aqui</div>
-                    <button class="btn">Remover amizade</button>
-                </div>
-
-                
+          <div class="card">
+            <img class="foto" src="../img/2.jpg" alt="">
+            <div class="info">
+              <div class="nome">Gabriel</div>
+              <div class="detalhe">Membro do Reclame Aqui </div>
             </div>
-
+            <button class="botao">+ Adicionar</button>
+          </div>
 
         </div>
-    </main>
 
+        <!-- MINHAS AMIZADES -->
+        <h2 class="secao-titulo">Minhas amizades</h2>
+
+        <div class="lista">
+          <div class="card">
+            <img class="foto" src="../img/3.jpg" alt="">
+            <div class="info">
+              <div class="nome">Lucas</div>
+              <div class="detalhe">Amigo do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          <div class="card">
+            <img class="foto" src="../img/4.jpg" alt="">
+            <div class="info">
+              <div class="nome">Beatriz</div>
+              <div class="detalhe">Amiga do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          <div class="card">
+            <img class="foto" src="../img/5.jpg" alt="">
+            <div class="info">
+              <div class="nome">Rafael</div>
+              <div class="detalhe">Amigo do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          <div class="card">
+            <img class="foto" src="../img/6.jpg" alt="">
+            <div class="info">
+              <div class="nome">Camila</div>
+              <div class="detalhe">Amiga do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          <div class="card">
+            <img class="foto" src="../img/7.jpg" alt="">
+            <div class="info">
+              <div class="nome">Heitor</div>
+              <div class="detalhe">Amigo do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          <div class="card">
+            <img class="foto" src="../img/8.jpg" alt="">
+            <div class="info">
+              <div class="nome">Larissa</div>
+              <div class="detalhe">Amiga do Reclame Aqui </div>
+            </div>
+            <button class="botao">Remover</button>
+          </div>
+
+          
+        </div>
+
+      </main>
     </div>
-    </div>
+
+  </div>
+
 </body>
 </html>
