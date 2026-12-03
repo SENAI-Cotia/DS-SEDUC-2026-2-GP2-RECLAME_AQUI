@@ -3,7 +3,8 @@
     padding: 0;
 }
 
-.contentHeader {
+.Header {
+    max-width: 100%;
     background: #fff;
 }   
 
@@ -27,8 +28,9 @@ header {
 
 .logo {
     display: flex;
-    align-items: center;
+    justify-content: center;
     width: 100%;
+    padding-right: 150px ;
 }
 
 .logo img {
@@ -67,7 +69,8 @@ header h3 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 30px;
+    margin: 30px 0px 30px 0px;
+    padding: 0px 500px 0px 450px ;
 }
 
 .titulo h2 {
@@ -79,6 +82,7 @@ header h3 {
 }
 
 .pesquisar {
+    max-width: 500px;
     background-color: #FFC83D;
     color: #5425B8;
     border: none;
@@ -95,6 +99,9 @@ section {
     margin: 0 auto;  
     max-width: 1000px; 
     width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap-reverse;
 }
 
 .card {
@@ -103,7 +110,7 @@ section {
     gap: 18px;
     padding: 20px;
     border-radius: 10px;
-    width: 900px;
+    width: 300px;
     margin-right: 100px;
     margin-bottom: 20px;
 
