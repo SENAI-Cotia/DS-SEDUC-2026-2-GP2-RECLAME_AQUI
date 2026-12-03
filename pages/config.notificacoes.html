@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notificações</title>
+
+    <link rel="stylesheet" href="../styles/config-notificacoes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+    </style>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+      <header class="cabecalho">
+
+        <div class="logo">
+            <img src="../img/logo.png" alt="Reclame Aqui da Vida">
+        </div>
+
+        <div class="perfil">
+            <p>🔔Meu perfil</p>
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="container">
+
+         <a href="configuracoes.html" class="voltar">
+            <i class="fa-solid fa-reply"></i>
+        </a>
+
+        <section class="painel">
+
+            <!-- TÍTULO -->
+
+            <div class="titulo">
+                <h1>Notificações</h1>
+                <p>Personalize como e quando deseja receber notificações.</p>
+            </div>
+
+
+            <!-- NOTIFICAÇÕES GERAIS -->
+
+            <div class="card notificacoes-gerais">
+
+                <div class="icone-notificacao">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+
+                <div class="informacao">
+                    <h2>Notificações gerais</h2>
+                    <p>Receba avisos importantes sobre sua conta e a plataforma.</p>
+                </div>
+
+                <label class="alternador">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+
+            <!-- PREFERÊNCIAS -->
+
+            <div class="card preferencias">
+
+                <div class="subtitulo">
+                    <h2>Preferências de notificações</h2>
+                    <p>Escolha quais notificações deseja receber.</p>
+                </div>
+
+
+                <!-- RESPOSTAS -->
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-solid fa-comment-dots"></i>
+
+                        <div>
+                            <h3>Respostas às reclamações</h3>
+                            <p>Quando alguém responder suas reclamações.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+
+                <!-- ATUALIZAÇÕES -->
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-solid fa-user-gear"></i>
+
+                        <div>
+                            <h3>Atualizações da conta</h3>
+                            <p>Informações sobre alterações na sua conta.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+
+                <!-- NOVIDADES -->
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-solid fa-bullhorn"></i>
+
+                        <div>
+                            <h3>Novidades da plataforma</h3>
+                            <p>Fique por dentro das novidades e melhorias.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+
+                <!-- LEMBRETES -->
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-regular fa-clock"></i>
+
+                        <div>
+                            <h3>Lembretes</h3>
+                            <p>Receba lembretes sobre suas atividades.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORMAS DE RECEBIMENTO -->
+
+            <div class="card recebimento">
+
+                <div class="subtitulo">
+                    <h2>Formas de recebimento</h2>
+                    <p>Escolha por onde deseja receber suas notificações.</p>
+                </div>
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-solid fa-globe"></i>
+
+                        <div>
+                            <h3>Notificações no site</h3>
+                            <p>Receba avisos enquanto estiver na plataforma.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+                <div class="opcao">
+
+                    <div class="opcao-conteudo">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <div>
+                            <h3>Notificações por e-mail</h3>
+                            <p>Receba atualizações diretamente no seu e-mail.</p>
+                        </div>
+                    </div>
+
+                    <label class="alternador">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTÃO SALVAR -->
+
+            <button class="btn-salvar" onclick="salvarAlteracoes()">
+                Salvar alterações
+            </button>
+
+
+            <!-- AVISO -->
+
+            <div class="aviso">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div>
+                    <h3>Fique por dentro!</h3>
+                    <p>Você pode alterar suas preferências de notificações sempre que quiser.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>
