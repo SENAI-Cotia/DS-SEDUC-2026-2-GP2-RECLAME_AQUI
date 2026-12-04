@@ -171,7 +171,7 @@ header {
     margin-right: 100px;
 }
 
-/* ===== O que eu adicionei ===== */
+/* ===== o que eu adicionei ===== */
 body {
     margin: 0;
     background: #fff3e6;
@@ -217,7 +217,7 @@ body {
     cursor: pointer;
 }
 
-/* ícone dos cards */
+/* icone dos cards */
 .grade .card {
     font-weight: 600;
     font-size: 14px;
@@ -240,7 +240,7 @@ body {
     gap: 12px;
 }
 
-/* Amizades */
+/* amizades */
 .busca {
     width: 100%;
     box-sizing: border-box;
@@ -271,7 +271,7 @@ body {
     cursor: pointer;
 }
 
-/* Criar desabafo */
+/* criar desabafo */
 .formulario input,
 .formulario textarea {
     width: 100%;
