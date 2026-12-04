@@ -84,7 +84,6 @@ header {
     top: 85px;
     left: 15px;
 
-    z-index: 4;
 }
 
 
@@ -93,6 +92,7 @@ header {
     display: flex;
     flex-direction: column;
 }
+
 
 
 
@@ -117,23 +117,17 @@ main {
     margin-bottom: 10px;
 }
 
-.voltar {
-    color: #963BFF;
-    font-size: 30px;
-    text-decoration: none;
-    margin-top: 3px;
-}
 
 .titulo h1 {
     color: #963BFF;
     font-size: 25px;
     font-weight: normal;
-    margin-bottom: 5px;
+    margin-bottom: 5px; 
 }
 
 .titulo p {
     font-size: 16px;
-    color: black;
+    color: #963BFF;
 }
 
 
@@ -166,13 +160,13 @@ main {
 .dia h3 {
     font-size: 16px;
     font-weight: normal;
-    color: black;
+    color: #5425B8;
     margin-bottom: 2px;
 }
 
 .dia p {
     font-size: 14px;
-    color: #555;
+    color: #5425b8b7;
 }
 
 
@@ -278,7 +272,7 @@ main {
 .usuario i {
     margin-right: 8px;
 }
-/* Links do menu */
+
 
 /* Efeito ao passar o mouse */
 .menu nav a:hover {
@@ -333,44 +327,31 @@ header {
     position: relative;  
 }
 
-.seta-voltar {
-    position: absolute;
-    left: -55px;
-    top: 6px;
-    width: 30px;
-    height: 30px;
-    cursor: pointer;
-    --cor: #333;   
+
+
+.dia:hover {
+    
+    background-color: #8B42E8;
 }
 
+.dia:hover p , .dia:hover h3{
+color :#fff ;
 
-.seta-voltar::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 5px;
-    width: 25px;
-    height: 4px;
-    background: var(--cor);
-    border-radius: 2px;
-    transform: translateY(-50%);
 }
 
-
-.seta-voltar::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 6px;
-    width: 16px;
-    height: 16px;
-    box-sizing: border-box;
-    border-left: 4px solid var(--cor);
-    border-bottom: 4px solid var(--cor);
-    border-radius: 2px;
-    transform: translateY(-50%) rotate(45deg);
+.voltar {
+    color: #8B45E8;
+    font-size: 22px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    /* usa o espaço da esquerda disponivel faz ele ir pro lado direito */
+   
+    margin-left: auto;
+   margin-right: 50px;
+   margin-top: 30px;
 }
 
-.seta-voltar:hover {
-    --cor: #5b1fb5;
+.icone {
+   color:#5425B8
 }
