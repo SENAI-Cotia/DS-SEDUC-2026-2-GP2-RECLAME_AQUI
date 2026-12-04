@@ -1,38 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f7e8da;
+}
+
 .contentHeader {
     background: #fff;
 }
 
-/* Menu lateral */
-.menu {
-    max-width: 250px;
+
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: white;
     width: 100%;
-    /* height: calc(100vh - 110px); */
-    height: 100vh;
+    height: 72px;
+    margin: 0 auto;
+}
 
-    margin-top: 110px;
+.logo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
 
+.logo img {
+    max-width: 150px;
+    width: 100%;
+    margin-left: 15px;
+}
+
+.nav-header {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 15px;
+}
+
+.nav-header a {
+    color: #5425B8;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+
+
+.usuario {
+    margin-bottom: 55px;
+    margin-top: 60px;
+}
+
+.usuario h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.usuario i {
+    margin-right: 8px;
+}
+
+
+.btn-menu {
+    font-size: 25px;
+    color: white;
     background-color: #5425B8;
-    padding: 20px;
-    box-sizing: border-box;
+
+    cursor: pointer;
+    border-radius: 5px;
 
     position: fixed;
-    /* top: 0; */
-    top: -110px;
-    left: 0;
-    z-index: 3;
+    top: 85px;
+    left: 15px;
 
-    transform: translateX(-100%); 
-    transition: transform 0.4s ease;
+    z-index: 4;
 }
-/* qnd clica no hamburguer o menu aparece,
- e qnd clica dnv ele se esconde */
- /*  <input type="checkbox" id="menu-hamburguer">
- */
-/* Quando o checkbox estiver marcado, o menu aparece */
-#menu-hamburguer:checked ~ .menu {
-    /* Devolve o menu à posição original */
-    transform: translateX(0);
+
+
+
+.pagina {
+    display: flex;
+    flex-direction: column;
 }
+
+
+
+.conteudo-humor {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+main {
+    width: 100%;
+}
+
+
+
+.titulo {
+    display: flex;
+    align-items: flex-start;
+    gap: 65px;
+
+    margin-bottom: 10px;
+}
+
+.voltar {
+    color: #963BFF;
+    font-size: 30px;
+    text-decoration: none;
+    margin-top: 3px;
+}
+
+.titulo h1 {
+    color: #963BFF;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.titulo p {
+    font-size: 16px;
+    color: black;
+}
+
+
+
+.dias {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+
+    margin-left: 100px;
+    margin-top: 10px;
+}
+
+
+
+.dia {
+    background-color: white;
+
+    width: 100%;
+    min-height: 53px;
+
+    border-radius: 20px;
+    padding: 8px 20px 8px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dia h3 {
+    font-size: 16px;
+    font-weight: normal;
+    color: black;
+    margin-bottom: 2px;
+}
+
+.dia p {
+    font-size: 14px;
+    color: #555;
+}
+
+
+
+.dia .carinha {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+.salvar {
+    width: calc(100% - 85px);
+    height: 53px;
+
+    margin: 30px 0 0 85px;
+
+    background-color: #5425B8;
+    color: white;
+
+    border: none;
+    border-radius: 18px;
+
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.salvar:hover {
+    background-color: #7135D4;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .logo img {
+        max-width: 120px;
+    }
+
+    .nav-header {
+        margin-right: 10px;
+        gap: 5px;
+    }
+
+    .nav-header a {
+        font-size: 14px;
+    }
+
+    .conteudo-humor {
+        padding: 20px 15px;
+    }
+
+    .titulo {
+        gap: 20px;
+    }
+
+    .titulo h1 {
+        font-size: 21px;
+    }
+
+    .titulo p {
+        font-size: 13px;
+    }
+
+    .dias {
+        margin-left: 0;
+        gap: 18px;
+    }
+
+    .dia {
+        padding: 8px 15px;
+    }
+
+    .salvar {
+        width: 100%;
+        margin-left: 0;
+        font-size: 19px;
+    }
+}
+
+
+
+.contentHeader {
+    background: #fff;
+}
+
+
 /* Usuário */
 .usuario {
     margin-bottom: 55px;
@@ -52,81 +279,12 @@
     margin-right: 8px;
 }
 /* Links do menu */
-.menu nav {
-    /* faz tds os links caber dentro do menu */
-    display: flex;
-    /* ele organiza um em baixo do outro */
-    flex-direction: column;
-     /*espaçamento entre cada elemento  */
-    gap: 10px;
-}
-/*  os links  */
-.menu nav a {
-    display: flex;
-    align-items: center;
-    /* organiza na vertical */
-    gap: 14px;
-    text-decoration: none;
-    /* tira a linha de baixo do link */
-    color: white;
-    font-size: 15px;
-    padding: 12px 15px;
-    border-radius: 10px;
-    font-family: "Poppins", sans-serif;
-  font-weight: 300;
-  font-style: normal;
-  
-}
-/* Ícones */
-.menu nav a i {
-    width: 25px;
-    /* centraliza os icones */
-    text-align: center;
-}
-/* Página selecionada */
-.menu nav a.user {
-    background-color: #8B42E8;
-}
+
 /* Efeito ao passar o mouse */
 .menu nav a:hover {
     /* qnd passar o mouse
      vai ficar roxo mais claro */
     background-color: #8B42E8;
-}
-
-/* Esconde o quadradinho de selecionar */
-#menu-hamburguer {
-    display: none;
-}
-/* Botão hambúrguer */
-.btn-menu {
-    font-size: 30px;
-    color: white;
-    background-color: #5425B8;
-    cursor: pointer;
-    border-radius: 5px;
-
-    /* Mantém o botão fixo na tela */
-    position: fixed;
-
-    /* Posiciona o botão */
-    top: 35px;
-    left: 20px;
-
-    /* Faz o botão aparecer na frente do menu */
-    z-index: 4;
-}
-
-/* faz o conteudo ficar do outro lado , msm dps de fechar o menu */
-.conteudo {
-    width: 100%;
-    padding: 30px;
-    margin-left: 250px;
-}
-/* faz com q td fique lado a lado, "menu" | "conteudo"  */
-.pagina {
-    display: flex;
-    flex-direction: column;
 }
 
 .logo {
@@ -171,6 +329,48 @@ header {
     margin-right: 100px;
 }
 
-body{
-    background-color: #fff3e8;
+.titulo {
+    position: relative;  
+}
+
+.seta-voltar {
+    position: absolute;
+    left: -55px;
+    top: 6px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    --cor: #333;   
+}
+
+
+.seta-voltar::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    width: 25px;
+    height: 4px;
+    background: var(--cor);
+    border-radius: 2px;
+    transform: translateY(-50%);
+}
+
+
+.seta-voltar::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 6px;
+    width: 16px;
+    height: 16px;
+    box-sizing: border-box;
+    border-left: 4px solid var(--cor);
+    border-bottom: 4px solid var(--cor);
+    border-radius: 2px;
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.seta-voltar:hover {
+    --cor: #5b1fb5;
 }
