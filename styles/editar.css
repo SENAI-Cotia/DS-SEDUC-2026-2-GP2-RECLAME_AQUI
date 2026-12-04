@@ -5,9 +5,25 @@
 }
 
 body {
-    background-color: #FFF4E8;
-    font-family: Arial, sans-serif;
+    background-color: #FFF4E8 ;
+      font-family: "Poppins", sans-serif;
 }
+.logo {
+     background: #fff;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-right: 150px ;
+    height: 150px;
+}
+
+.logo img {
+    max-width: 200px;
+    height: 75px;
+    margin-top: 48px;
+    margin-right: 520px;
+}
+
 .fa-reply {
     color: #5425B8;
     font-size: 25px;
@@ -21,7 +37,7 @@ body {
     width: 90%;
     max-width: 900px;
     margin: 40px auto;
-    background-color: #f5eadb;
+    background-color:  #E7D7E1;
     padding: 35px;
     border-radius: 10px;
     position: relative;
@@ -32,7 +48,7 @@ header {
 }
 
 header h2 {
-    color: #8B45E8;
+    color: #5425B8;;
     font-size: 27px;
     margin-bottom: 10px;
 }
@@ -46,7 +62,7 @@ header p {
 .foto {
     text-align: center;
     margin-bottom: 30px;
-    background-color: #FFF4E8;
+    background-color: #fff;;
     padding: 25px;
     border-radius: 12px;
 }
@@ -66,7 +82,7 @@ header p {
 }
 
 .imagem:hover {
-    background-color: #5425B8;
+    background-color: #8B45E8;
 }
 
 .imagem i {
@@ -75,26 +91,21 @@ header p {
 }
 
 .foto h3 {
-    color: #8B45E8;
+    color: #5425B8;
     margin: 12px;
 }
 
 .alterar {
-    background-color: #8B45E8;
-    color: white;
+    background-color: #F5D36D;
+    color: #5425B8;
     padding: 10px 20px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
-    transition: 0.3s;
-}
-
-.alterar:hover {
-    background-color: #8B45E8;
 }
 
 .formulario {
-    background-color: #FFF4E8;
+    background-color:#fff;
     padding: 25px;
     border-radius: 12px;
 }
@@ -119,7 +130,12 @@ input, textarea {
     border-radius: 8px;
     outline: none;
     font-size: 15px;
-    background-color: azure;
+    background-color:  #E7D7E1;
+    border-bottom: 2px solid #F5D36D;
+}
+
+input{
+    border-bottom: 2px solid #F5D36D;
 }
 
 input:focus, textarea:focus {
@@ -139,13 +155,13 @@ textarea {
 }
 
 .cancelar {
-    background-color: #FF7139;
-    color: azure;
+    background-color: #F5D36D;
+    color: #8B45E8;
 }
 
 .salvar {
-    background-color: #FFC83D;
-    color: #5425B8;
+    background-color:#8B45E8;
+    color: white;
 }
 
 .botoes button {
@@ -159,10 +175,10 @@ textarea {
 }
 
 .cancelar:hover {
-    background-color: #FF7139;
+    background-color: #FFC83D;
 }
 
 .salvar:hover {
-    background-color: #FFC83D;
+    background-color: #5425B8;
     color: azure;
 }
