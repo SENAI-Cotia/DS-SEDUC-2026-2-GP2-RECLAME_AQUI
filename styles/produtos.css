@@ -127,7 +127,7 @@
 
 /* faz o conteudo ficar do outro lado , msm dps de fechar o menu */
 .conteudo {
-    margin-left: 250px;
+    margin-left: 35px;
     padding: 30px;
     box-sizing: border-box;
 }
