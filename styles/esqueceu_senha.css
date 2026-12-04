@@ -10,7 +10,7 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-ntenha este código igual em todos os arquivos CSS
+
 .contentHeader {
     background: #fff;
     width: 100%;
@@ -26,7 +26,7 @@ ntenha este código igual em todos os arquivos CSS
     max-width: 200px;
     width: 100%;
     margin-top: 20px;
-    margin-left: 15px;
+    margin-left: 7px;
 }
 
 header {
