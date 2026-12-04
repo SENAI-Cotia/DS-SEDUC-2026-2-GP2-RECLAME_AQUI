@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF4E8 ;
+      font-family: "Poppins", sans-serif;
+}
+.logo {
+     background: #fff;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-right: 150px ;
+    height: 150px;
+}
+
+.logo img {
+    max-width: 200px;
+    height: 75px;
+    margin-top: 48px;
+    margin-right: 520px;
+}
+
+.fa-reply {
+    color: #5425B8;
+    font-size: 25px;
+    cursor: pointer;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color:  #E7D7E1;
+    padding: 35px;
+    border-radius: 10px;
+    position: relative;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h2 {
+    color: #5425B8;;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #5425B8;
+}
+
+/* Foto */
+
+.foto {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: #fff;;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.imagem {
+    background-color: #8B45E8;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.imagem:hover {
+    background-color: #8B45E8;
+}
+
+.imagem i {
+    color: white;
+    font-size: 40px;
+}
+
+.foto h3 {
+    color: #5425B8;
+    margin: 12px;
+}
+
+.alterar {
+    background-color: #F5D36D;
+    color: #5425B8;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.formulario {
+    background-color:#fff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.formulario h3 {
+    color: #8B45E8;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #8B45E8;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6c7e2;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    background-color:  #E7D7E1;
+    border-bottom: 2px solid #F5D36D;
+}
+
+input{
+    border-bottom: 2px solid #F5D36D;
+}
+
+input:focus, textarea:focus {
+    border-color: #8B45E8;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.cancelar {
+    background-color: #F5D36D;
+    color: #8B45E8;
+}
+
+.salvar {
+    background-color:#8B45E8;
+    color: white;
+}
+
+.botoes button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancelar:hover {
+    background-color: #FFC83D;
+}
+
+.salvar:hover {
+    background-color: #5425B8;
+    color: azure;
+}
