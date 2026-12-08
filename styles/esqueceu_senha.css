@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF4E8;
+    font-family: "Poppins", sans-serif;
+}
+
+ntenha este código igual em todos os arquivos CSS
+.contentHeader {
+    background: #fff;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.logo img {
+    max-width: 200px;
+    width: 100%;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    max-width: 900px;
+    width: 100%;
+    height: 150px;
+    margin: 0 auto;
+}
+
+/* Caixa de recuperação */
+.esqueci {
+    background-color: white;
+    margin: 61px auto 0;
+    display: block;
+    max-width: 700px;
+    width: calc(100% - 40px);
+    min-height: 530px;
+    border-radius: 20px;
+    box-shadow: 0px 1px 5px 1px #9979dc;
+    padding-bottom: 20px;
+}
+
+/* Imagem do cadeado */
+.esqueci img {
+    max-width: 150px;
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+    padding: 50px;
+    margin-top: 10px;
+}
+
+/* Título */
+.esqueci h1 {
+    font-family: "Poppins", sans-serif;
+    color: #5425B8;
+    text-align: center;
+}
+
+/* Subtítulo */
+.esqueci h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: #8C8B8A;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 10px;
+    padding: 0 10px;
+}
+
+/* Label do e-mail */
+.email label {
+    color: #5425B8;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    display: block;
+    max-width: 590px;
+    width: calc(100% - 40px);
+    margin: 0 auto 6px;
+}
+
+/* Campo de e-mail */
+.campo {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 0 10px;
+    color: #5425B8;
+    opacity: 0.8;
+    border: 2px solid #FFC83D;
+    max-width: 590px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    height: 50px;
+}
+
+.campo i {
+    margin-right: 10px;
+}
+
+.campo input {
+    border: none;
+    outline: none;
+    padding: 12px;
+    width: 100%;
+}
+
+.campo input::placeholder {
+    color: #5425B8;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    opacity: 0.6;
+}
+
+/* Botão enviar */
+.enviar button {
+    max-width: 590px;
+    width: calc(100% - 40px);
+    display: block;
+    height: 50px;
+    border-radius: 25px;
+    border: 0;
+    margin: 20px auto 0;
+    background-color: #5425B8;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Link voltar */
+.esqueci a {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    color: #5425B8;
+    font-size: 15px;
+    text-align: center;
+    display: block;
+    margin-top: 15px;
+}
