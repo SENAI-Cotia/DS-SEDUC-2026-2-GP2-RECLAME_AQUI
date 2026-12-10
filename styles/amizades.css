@@ -1,5 +1,5 @@
 .contentHeader {
-    background: #fff;
+   background: #fff;
 }
 
 /* Menu lateral */
@@ -84,9 +84,9 @@
     text-align: center;
 }
 /* Página selecionada */
-.menu nav a.user {
-    background-color: #8B42E8;
-}
+
+
+
 /* Efeito ao passar o mouse */
 .menu nav a:hover {
     /* qnd passar o mouse
@@ -146,7 +146,7 @@ header {
     display: flex;
     align-items: center;
     background-color: white;
-      max-width: 900px;
+    max-width: 900px;
     width: 100%;
     height: 150px;
     margin: 0 auto;
@@ -308,8 +308,8 @@ footer {
     width: 100%;
     background-color:#5425B8;
     color: white;
-    padding: 24px 30px 10px;
     margin-top: 60px;
+    
 }
 .Conteudo-da-footer {
     display: flex;
@@ -318,7 +318,7 @@ footer {
     gap: 20px;
 }
 .Principal-da-footer {
-    max-width: 280px;
+    margin: 13px 40px;
 }
 .Principal-da-footer h2 {
     font-size: 24px;
@@ -333,6 +333,7 @@ footer {
     line-height: 1.5;
 }
 .ajuda {
+    margin: 13px 40px;
     text-align: center;
 }
 .ajuda h3 {
