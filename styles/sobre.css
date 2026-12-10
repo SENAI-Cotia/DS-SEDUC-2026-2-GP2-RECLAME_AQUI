@@ -2,11 +2,12 @@
 
 
 .contentHeader {
-    background: #fff3e8;
+    background: #fff;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Poppins", sans-serif;
+    
 }
 
 /* Menu lateral */
@@ -52,6 +53,7 @@
     font-weight: 600;
     font-family: "Poppins", sans-serif;
   font-weight: 300;
+
   font-style: normal;
 }
 /* o espaçamento do ola usuario */
@@ -128,7 +130,9 @@
 .conteudo {
     width: 100%;
     padding: 30px;
-    margin-left: 250px;
+    margin-left: 185px;
+    
+    
 }
 /* faz com q td fique lado a lado, "menu" | "conteudo"  */
 .pagina {
@@ -192,6 +196,7 @@ main {
     padding: 18px;
     border-radius: 8px;
     width: 70%;
+    align-items: center;
 }
 
 .banner h1 {
@@ -209,6 +214,7 @@ button {
     padding: 13px;
     border-radius: 7px;
     font-weight: bold;
+    
     
 }
 
@@ -232,7 +238,7 @@ button {
 
 .card {
     background-color: white;
-    width: 40%;
+    width: 34%;
     padding: 18px;
     border-radius: 8px;
     box-shadow:  3px 4px #a7a7a7;

@@ -323,8 +323,9 @@ header {
     margin-right: 100px;
 }
 
-.titulo {
+.titulo{
     position: relative;  
+    margin-left: 111px;
 }
 
 
@@ -340,7 +341,7 @@ color :#fff ;
 }
 
 .voltar {
-    color: #8B45E8;
+      color: #8B45E8;
     font-size: 22px;
     text-decoration: none;
     display: flex;
@@ -348,10 +349,11 @@ color :#fff ;
     /* usa o espaço da esquerda disponivel faz ele ir pro lado direito */
    
     margin-left: auto;
-   margin-right: 50px;
+   margin-right: 5px;
    margin-top: 30px;
 }
 
 .icone {
    color:#5425B8
 }
+
