@@ -96,6 +96,10 @@
     /* centraliza os icones */
     text-align: center;
 }
+.menu nav a.perfil-link,
+.nav-header a.perfil-link {
+    color: #8B42E8;
+}
 /* Página selecionada */
 .menu nav a.user {
     background-color: #8B42E8;
