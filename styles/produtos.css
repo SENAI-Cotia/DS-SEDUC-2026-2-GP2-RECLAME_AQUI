@@ -274,6 +274,10 @@ body {
     cursor: pointer;
 }
 
+a.chip {
+    text-decoration: none;
+}
+
 .chip:hover {
     background: #DCC9F8;
 }
