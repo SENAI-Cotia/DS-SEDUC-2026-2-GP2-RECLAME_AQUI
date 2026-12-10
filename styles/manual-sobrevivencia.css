@@ -129,5 +129,13 @@ main{
     font-size: 20PX;
 }
 
+.voltar {
+     color: #8B45E8;
+    font-size: 22px;
+    text-decoration: none;
+    position: absolute;
+    right: 35px;
+    top: 35px;
+}
 
  
