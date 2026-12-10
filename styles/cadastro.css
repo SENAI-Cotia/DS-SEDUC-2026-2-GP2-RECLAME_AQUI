@@ -13,7 +13,6 @@ body {
 }
 .contentHeader {
     background: #fff;
-    box-shadow: 0 3px 8px #00000020;
     position: relative;
 }
 .logo {
@@ -54,12 +53,12 @@ main {
     margin-bottom: 8px;
 }
 .subtitulo {
-    font-size: 17px;
-    color: #645773;
+    font-size: 19px;
+    color: #460096;
     margin-bottom: 15px;
 }
 .linha-cadastro {
-    max-width: 400px;
+    max-width: 450px;
     width: 100%;
     height: 2px;
     border: none;
@@ -83,17 +82,17 @@ main {
     text-align: left;
 }
 .campo label {
-    color: #32175E;
+    color: #340079;
     font-size: 17px;
 }
 .campo input {
     width: 100%;
     height: 47px;
-    border: 1px solid #32175E;
+    border: 1px solid #4a07b4;
     border-radius: 4px;
     padding: 10px;
     font-size: 16px;
-    color: #32175E;
+    color: #4c03c2;
     background-color: white;
     transition: border-color 0.1s;
 }
@@ -119,35 +118,33 @@ main {
 .btn-cadastrar:hover {
     background-color: #8B42E8;
 }
-.texto-login {
+.Redir-login {
     font-size: 15px;
     color: #645773;
     margin-top: 12px;
 }
-.texto-login a {
+.Redir-login a {
     color: #5425B8;
     font-weight: bold;
     text-decoration: none;
 }
-.texto-login a:hover {
+.Redir-login a:hover {
     text-decoration: underline;
 }
-.separador {
+.hr {
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: 100%;
     gap: 30px;
     margin-top: 18px;
     margin-bottom: 18px;
 }
-.separador hr {
-    flex: 1;
+.hr hr {
+    width: 350px;
     height: 2px;
     border: none;
     background-color: #DDA62A;
 }
-.separador strong {
+.hr strong {
     font-size: 18px;
     color: #32175E;
 }
@@ -180,55 +177,54 @@ footer {
     color: white;
     padding: 24px 30px 10px;
 }
-.footer-conteudo {
+.Conteudo-da-footer {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 20px;
 }
-.footer-logo {
+.Principal-da-footer {
     max-width: 280px;
 }
-.footer-logo h2 {
+.Principal-da-footer h2 {
     font-size: 24px;
-    color: white;
     margin-bottom: 8px;
 }
-.footer-logo span {
+.Principal-da-footer span {
     color: #DDA62A;
 }
-.footer-logo p {
+.Principal-da-footer p {
     font-size: 14px;
     color: #CCCCCC;
     line-height: 1.5;
 }
-.footer-ajuda {
+.ajuda {
     text-align: center;
 }
-.footer-ajuda h3 {
+.ajuda h3 {
     font-size: 18px;
     margin-bottom: 10px;
 }
-.footer-ajuda nav {
+.ajuda nav {
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
-.footer-ajuda nav a {
-    color: #CCCCCC;
+.ajuda a {
     font-size: 14px;
+    color: #CCCCCC;
     text-decoration: none;
 }
-.footer-ajuda nav a:hover {
+.ajuda a:hover {
     color: #DDA62A;
 }
-.footer-linha {
+.hr2 {
     height: 1px;
     border: none;
     background-color: #414141;
     margin: 18px 0 12px;
 }
-.footer-final {
+.fim {
     text-align: center;
     font-size: 12px;
     color: #AAAAAA;

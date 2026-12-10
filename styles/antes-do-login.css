@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    color: #32175E;
+    font-family: "Times New Roman", serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.contentHeader {
+    background-color: white;
+}
+header {
+    display: flex;
+    align-items: center;
+    max-width: 900px;
+    width: 100%;
+    height: 120px;
+    margin: 0 auto;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.logo img {
+    max-width: 200px;
+    width: 100%;
+    margin-left: 15px;
+}
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.login{
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.slogan {
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto;
+}
+.slogan h1 {
+    font-size: 35px;
+    color: #460096;
+}
+.slogan h2 {
+    color: #E87512;
+    font-size: 54px;
+    margin-left: 20px;
+}
+.slogan hr {
+    height: 2px;
+    border: none;
+    background-color: #DDA62A;
+    width: 400px;
+    margin: 25px 0;
+}
+.slogan p {
+    font-size: 19px;
+    line-height: 1.5;
+}
+.opcoesDeLogin {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.opcoesDeLogin h2{
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+.subtitulozinho {
+    font-size: 19px;
+    color: #460096;
+    margin-bottom: 25px;
+}
+.btn-login {
+    background-color: #5425B8;
+    color: white;
+    border: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 400px;
+    width: 100%;
+    height: 50px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 0 auto;
+}
+.btn-login:hover {
+    background-color: #8B42E8;
+}
+.btn-google {
+    gap: 7px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 400px;
+    width: 100%;
+    height: 50px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 0 auto;
+}
+.btn-google img {
+    width: 22px;
+    height: 22px;
+}
+.btn-google:hover {
+    background-color: #F2F2F2;
+}
+.hr {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+.hr hr {
+    height: 2px;
+    border: none;
+    background-color: #DDA62A;
+    width: 350px;
+}
+footer {
+    width: 100%;
+    background-color: #222222;
+    color: white;
+    padding: 24px 30px 10px;
+}
+.Conteudo-da-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+.Principal-da-footer {
+    max-width: 280px;
+}
+.Principal-da-footer h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.Principal-da-footer span {
+    color: #DDA62A;
+}
+.Principal-da-footer p {
+    font-size: 14px;
+    color: #CCCCCC;
+    line-height: 1.5;
+}
+.ajuda {
+    text-align: center;
+}
+.ajuda h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.ajuda nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.ajuda a {
+    font-size: 14px;
+    color: #CCCCCC;
+    text-decoration: none;
+}
+.ajuda a:hover {
+    color: #DDA62A;
+}
+.hr2 {
+    height: 1px;
+    border: none;
+    background-color: #414141;
+    margin: 18px 0 12px;
+}
+.fim {
+    text-align: center;
+    font-size: 12px;
+    color: #AAAAAA;
+}
