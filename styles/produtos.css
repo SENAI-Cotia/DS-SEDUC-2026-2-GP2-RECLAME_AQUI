@@ -1,9 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
-
-*,
-*::before,
-*::after {
-    font-family: "Poppins", sans-serif;
+* {
+    margin: 0;
+    padding: 0;
 }
 
 .contentHeader {
@@ -127,20 +124,22 @@
 
 /* faz o conteudo ficar do outro lado , msm dps de fechar o menu */
 .conteudo {
-    margin-left: 35px;
+    width: 100%;
     padding: 30px;
-    box-sizing: border-box;
+    max-width: 100%;
+    margin: 0 auto;
 }
 /* faz com q td fique lado a lado, "menu" | "conteudo"  */
 .pagina {
     display: flex;
-    flex-direction: column;
+    flex-direction: column;    
 }
 
 .logo {
     display: flex;
     align-items: center;
     width: 100%;
+    
 }
 
 .logo img {
@@ -168,7 +167,7 @@ header {
     align-items: center;
     text-decoration: none;
     white-space: nowrap;
-    width: 20px;
+    
 }
 
 .nav-header {
@@ -181,13 +180,13 @@ header {
 .feed {
     max-width: 800px;
     margin: 0 auto;
-    padding: 0 20px;
-    
+    padding: 0 20px;   
 }
 
 body {
     background: #fdf1e4;
     font-family: "Poppins", sans-serif;
+    
 }
 
 .feed h1 {
@@ -197,6 +196,7 @@ body {
     display: flex;
     align-items: center;
     gap: 14px;
+    
 }
 
 .feed h1 i {
@@ -209,6 +209,7 @@ body {
     font-size: 14px;
     font-weight: 300;
     margin: 10px 0 20px;
+    
 }
 
 .card {
@@ -365,15 +366,10 @@ a:focus-visible {
     outline: 2px solid #8B42E8;
     outline-offset: 2px;
 }
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
-*,
-*::before,
-*::after {
-    font-family: "Poppins", sans-serif;
-}
 
-header, .feed {
+
+.feed {
     max-width: 800px;
     margin: 0 auto;
 }
