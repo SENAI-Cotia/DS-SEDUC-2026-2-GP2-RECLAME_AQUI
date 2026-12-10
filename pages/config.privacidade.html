@@ -1,177 +1,146 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Privacidade</title>
-
     <link rel="stylesheet" href="../styles/config-privacidade.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
+     <script src="https://kit.fontawesome.com/870e23b194.js" crossorigin="anonymous"></script>
+     <style>
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pinyon+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 </style>
-
 </head>
-
 <body>
-
-    <!-- CABEÇALHO -->
-    <header class="cabecalho">
+      <header>
+    <div class="conteudo-header">
 
         <div class="logo">
-            <img src="../img/logo.png" alt="Reclame Aqui da Vida">
+            <img src="../img/logo.png">
         </div>
 
-        <div class="perfil">
-            <p>🔔Meu perfil</p>
-        </div>
+        <nav class="nav-header">
+            <a href="#">🔔</a>
+            <a href="#">Meu perfil</a>
+        </nav>
 
-    </header>
+    </div>
+</header>
 
-    <!-- CONTEÚDO PRINCIPAL -->
-    <main class="container">
-
-        <a href="configuracoes.html" class="voltar">
+<main>
+    <a href="configuracoes.html" class="voltar">
             <i class="fa-solid fa-reply"></i>
         </a>
+
+        <div class="privacidade">
+            <h2>Privacidade</h2>
+            <p>Controle quem pode ver suas informações e como elas são usadas.</p>
+        </div>
+
+        <div class="card-publico">
+                
+            <div class="icon">
+
+           
+              <i class="fa-solid fa-unlock"></i>
+
+ <div class="publico">
+          
+            <h2>Perfil público</h2>
+            <p>Seu perfil será visivel para outros usuários da plataforma.</p>
+        </div> 
+    </div>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
         
-        <section class="painel">
+        </div>
+       
 
-            <div class="titulo">
-                <h1>Privacidade</h1>
-                <p>Controle quem pode ver suas informações e como elas são usadas.</p>
+        <div class="opcoes">
+
+            <div class="perfil">
+            <h2>Informações do perfil</h2>
+            <p>Escolha quais informações podem ser exibidas no seu perfil.</p>
+       </div>
+
+        <div class="opcao">
+            <div class="icon">
+                 <i class="fa-regular fa-user"></i>
+
+                <div class="user">
+                   
+               <h2>Nome do usuário</h2>
+                </div>
+           
+             <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+        </div>
+
+        <div class="opcao">
+            <hr>
+             
+            <div class="icon">
+          <i class="fa-regular fa-envelope"></i>
+        
+          <div class="emaill">
+            <h2>E-mail</h2>
+            
+          </div>
+           
+             <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+         </div>
+        </div>
+
+        <div class="opcao">
+            <hr>
+            <div class="icon">
+            <i class="fa-regular fa-calendar"></i>
+
+            <div class="nascer">
+             <h2>Data de nascimento</h2>   
             </div>
+            
+             <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+        </div>
 
+        <div class="opcao">
+         <hr>
+            <div class="icon">
 
-            <!-- PERFIL PÚBLICO -->
-            <div class="card perfil-publico">
+            <i class="fa-solid fa-chart-column"></i>
 
-                <div class="icone-escudo">
-                <i class="fa-solid fa-unlock"></i>
-                    
-                </div>
-
-                <div class="informacao">
-                    <h2>Perfil público</h2>
-                    <p>Seu perfil será visível para outros usuários da plataforma.</p>
-                </div>
-
-                <label class="alterar">
-                    <input type="checkbox" checked>
-                    <span class="mudar"></span>
-                </label>
-
+            <div class="recente">
+           <h2>Suas atividades recentes</h2>
             </div>
+           
+             <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+        </div>
+    </div>
 
+        <div class="salvar">
+            <h2>Salvar alterações</h2>
+        </div>
 
-            <!-- INFORMAÇÕES DO PERFIL -->
-            <div class="card informacoes">
-
-                <div class="subtitulo">
-                    <h2>Informações do perfil</h2>
-                    <p>Escolha quais informações podem ser exibidas no seu perfil.</p>
-                </div>
-
-
-                <div class="linha">
-
-                    <i class="fa-regular fa-user"></i>
-
-                    <span>Nome de usuário</span>
-
-                    <label class="alterar">
-                        <input type="checkbox" checked>
-                        <span class="mudar"></span>
-                    </label>
-
-                </div>
-
-
-                <div class="linha">
-
-                    <i class="fa-regular fa-envelope"></i>
-
-                    <span>E-mail</span>
-
-                    <label class="alterar">
-                        <input type="checkbox">
-                        <span class="mudar"></span>
-                    </label>
-
-                </div>
-
-
-                <div class="linha">
-
-                    <i class="fa-regular fa-calendar-days"></i>
-
-                    <span>Data de nascimento</span>
-
-                    <label class="alterar">
-                        <input type="checkbox">
-                        <span class="mudar"></span>
-                    </label>
-
-                </div>
-
-
-                <div class="linha">
-
-                    <i class="fa-solid fa-chart-simple"></i>
-
-                    <span>Suas atividades recentes</span>
-
-                    <label class="alterar">
-                        <input type="checkbox" checked>
-                        <span class="mudar"></span>
-                    </label>
-
-                </div>
-
-            </div>
-
-
-            <!-- COMPARTILHAMENTO DE DADOS -->
-            <div class="card compartilhamento">
-
-                <i class="fa-solid fa-chart-column"></i>
-
-                <div class="informacao">
-                    <h2>Compartilhamento de dados</h2>
-                    <p>Permita o uso das suas informações para melhorar sua experiência.</p>
-                </div>
-
-                <label class="alterar">
-                    <input type="checkbox" checked>
-                    <span class="mudar"></span>
-                </label>
-
-            </div>
-
-
-            <!-- BOTÃO SALVAR -->
-            <button class="btn-salvar" onclick="salvarAlteracoes()">
-                Salvar alterações
-            </button>
-
-
-            <!-- AVISO -->
-            <div class="aviso">
-
-                <i class="fa-solid fa-shield-halved"></i>
-
-                <div>
-                    <h3>Sua privacidade é importante!</h3>
-                    <p>Seus dados estão protegidos e só são usados para melhorar sua experiência na plataforma.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
+        <div class="importante">
+            <h3>Sua privacidade é importante!</h3>
+            <p>Seus dados estão protegidos e são usados para melhorar sua experiência na plataforma.</p>
+        </div> 
+    
+</main>
 </body>
 </html>

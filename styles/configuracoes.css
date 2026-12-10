@@ -144,6 +144,8 @@ body{
     box-sizing: border-box;
 }
 
+    
+
 .logo {
     display: flex;
     align-items: center;
@@ -243,8 +245,8 @@ header {
     color: #5425B8;
 }
 
-.fa-user, .fa-unlock, .fa-shield-halved, .fa-bell, .fa-palette, .fa-ban {
-    color: #8B45E8;
+.fa-user-check, .fa-unlock, .fa-shield-halved, .fa-bell, .fa-palette, .fa-ban {
+    color: #FFC83D;
     font-size: 20PX;
 }
 
