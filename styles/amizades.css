@@ -1,33 +1,27 @@
-* {
-    margin: 0;
-    padding: 0;
+.contentHeader {
+    background: #fff;
 }
 
 /* Menu lateral */
 .menu {
     max-width: 250px;
     width: 100%;
-    min-height: 100vh;
+    /* height: calc(100vh - 110px); */
+    height: 100vh;
+
+    margin-top: 110px;
+
     background-color: #5425B8;
     padding: 20px;
     box-sizing: border-box;
-    margin-top: 110px;
-    
 
-    /* Mantém o menu fixo na tela */
     position: fixed;
-
-    /* Posiciona o menu no canto superior esquerdo */
-    top: 0;
+    /* top: 0; */
+    top: -110px;
     left: 0;
-
-    /* Faz o menu ficar atrás do botão */
     z-index: 3;
 
-    /* Esconde o menu deslocando-o para a esquerda */
-    transform: translateX(-100%);
-
-    /* Cria uma animação suave de 0.4 segundo */
+    transform: translateX(-100%); 
     transition: transform 0.4s ease;
 }
 /* qnd clica no hamburguer o menu aparece,
@@ -39,9 +33,7 @@
     /* Devolve o menu à posição original */
     transform: translateX(0);
 }
-
 /* Usuário */
-
 .usuario {
     margin-bottom: 55px;
     margin-top: 60px;
@@ -59,9 +51,7 @@
 .usuario i {
     margin-right: 8px;
 }
-
 /* Links do menu */
-
 .menu nav {
     /* faz tds os links caber dentro do menu */
     display: flex;
@@ -70,7 +60,6 @@
      /*espaçamento entre cada elemento  */
     gap: 10px;
 }
-
 /*  os links  */
 .menu nav a {
     display: flex;
@@ -86,34 +75,19 @@
     font-family: "Poppins", sans-serif;
   font-weight: 300;
   font-style: normal;
+  
 }
-
 /* Ícones */
-
 .menu nav a i {
     width: 25px;
     /* centraliza os icones */
     text-align: center;
 }
-
 /* Página selecionada */
-
-.menu nav a.ativo {
-    /* faz com q o fundo do link
-     clicado fique um roxo mais claro */
-     /* caso precise deixar outra parte roxinha, faça isso */
-     /* <a href="#" class="ativo">
-            <i class="fa-solid fa-house"></i>
-            Início
-        </a>
- */
- /* apenas modifique como por exemplo
-  colocar no sobre, etc. */
+.menu nav a.user {
     background-color: #8B42E8;
 }
-
 /* Efeito ao passar o mouse */
-
 .menu nav a:hover {
     /* qnd passar o mouse
      vai ficar roxo mais claro */
@@ -124,26 +98,22 @@
 #menu-hamburguer {
     display: none;
 }
-
 /* Botão hambúrguer */
 .btn-menu {
     font-size: 30px;
     color: white;
     background-color: #5425B8;
     cursor: pointer;
-    border-radius: 6px;
+    border-radius: 5px;
 
-    width: 38px;
-    height: 35px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
+    /* Mantém o botão fixo na tela */
     position: fixed;
-    top: 130px;
+
+    /* Posiciona o botão */
+    top: 35px;
     left: 20px;
 
+    /* Faz o botão aparecer na frente do menu */
     z-index: 4;
 }
 
@@ -156,6 +126,7 @@
 /* faz com q td fique lado a lado, "menu" | "conteudo"  */
 .pagina {
     display: flex;
+    flex-direction: column;
 }
 
 .logo {
@@ -175,12 +146,11 @@ header {
     display: flex;
     align-items: center;
     background-color: white;
-    max-width: 100%;
+      max-width: 900px;
     width: 100%;
-    height: 110px !important;
-    
+    height: 150px;
+    margin: 0 auto;
 }
-
 
 .nav-header a {
     font-family: "Poppins", sans-serif;
@@ -201,263 +171,131 @@ header {
     margin-right: 100px;
 }
 
-
-/* ===== RESET E VARIÁVEIS ===== */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-:root {
-    --roxo: #9333ea;
-    --roxo-escuro: #5b21b6;
-    --amarelo: #fec83a;
-    --creme: #fef3e6;
-    --branco: #ffffff;
-    --cinza: #8a8a8a;
-}
-
+/* ===== o que eu adicionei ===== */
 body {
-     font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-style: normal;
-    background-color: var(--creme);
-   
+    margin: 0;
+    background: #fff3e6;
+    color: #5425B8;
+    font-family: "Poppins", sans-serif;
 }
 
-/* ===== HEADER ===== */
-header {
-    background-color: var(--branco);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 30px;
-    height: 94px;
-     height: 94px;
-    padding: 10px 30px;
-    box-sizing: border-box;
-}
-
-.logo img {
-    height: 75px;
-    width: auto;
-}
-
-.nav-header {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.nav-header a {
-    text-decoration: none;
-    color: var(--roxo-escuro);
-    font-weight: 600;
-    font-size: 18px;
-}
-
-/* ===== PÁGINA ===== */
-.pagina {
-    position: relative;
-    padding: 30px 28px 50px;
-}
-
-
-
-/* ===== CONTEÚDO ===== */
 .conteudo {
+    box-sizing: border-box;
     width: 100%;
-    max-width: 760px;
+    max-width: 900px;
     margin: 0 auto;
 }
 
-.banner {
-    display: none;
+/* caixa branca */
+.card {
+    display: block;
+    background: #fff;
+    color: #5425B8;
+    text-decoration: none;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
 }
 
-main h1 {
-    color: var(--roxo);
-    font-size: 28px;
-    font-weight: 700;
-    margin-bottom: 10px;
+/* caixa roxa */
+.destaque {
+    background: #5425B8;
+    color: #fff;
+    border-radius: 14px;
+    padding: 20px;
 }
 
-main h1::after {
-    content: "♥";
-    margin-left: 12px;
-}
-
-main p {
-    color: var(--cinza);
-    font-size: 12px;
+.destaque button {
+    width: 100%;
+    background: #ffc93c;
+    color: #5425B8;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px;
     font-weight: 600;
-    margin-bottom: 20px;
+    margin-top: 10px;
+    cursor: pointer;
 }
 
-main p::first-letter {
-    text-transform: uppercase;
+/* icone dos cards */
+.grade .card {
+    font-weight: 600;
+    font-size: 14px;
 }
 
-/* ===== BOX (GRID) =====
-   O banner roxo é um pseudo-elemento que ocupa as linhas 1 a 3,
-   e o h2, o p e o botão ficam por cima dele. */
-.box {
+.grade .card i {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.trofeu {
+    color: #f58a3c;
+}
+
+/* 2 colunas */
+.grade {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    column-gap: 27px;
-    row-gap: 0;
+    gap: 12px;
 }
 
-.box::before {
-    content: "";
-    grid-column: 1 / -1;
-    grid-row: 1 / 4;
-    background-color: var(--roxo-escuro);
-    border-radius: 6px;
+/* amizades */
+.busca {
+    width: 100%;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 12px;
+    padding: 14px;
 }
 
-/* Textos do banner */
-.box > h2:nth-of-type(1) {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    color: var(--branco);
-    font-size: 18px;
-    font-weight: 600;
-    margin: 24px 28px 8px;
-}
-
-.box > p {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    color: var(--branco);
-    font-size: 12px;
-    font-weight: 600;
-    margin: 0 28px 18px;
-}
-
-.box > h2:nth-of-type(1)::first-letter,
-.box > p::first-letter {
-    text-transform: uppercase;
-}
-
-.btn {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    display: block;
-    background-color: var(--amarelo);
-    color: #222;
-    border: none;
-    border-radius: 6px;
-    font-family: inherit;
-    font-size: 15px;
-    padding: 10px;
-    margin: 0 28px 24px;
-    cursor: pointer;
-    transition: filter 0.2s;
-}
-
-.btn:hover {
-    filter: brightness(0.95);
-}
-
-/* Títulos de seção */
-.box > h2:nth-of-type(2) {
-    grid-column: 1 / -1;
-    color: var(--roxo);
-    font-size: 15px;
-    font-weight: 600;
-    margin: 28px 0 8px 6px;
-}
-
-.box > h2:nth-of-type(3) {
-    grid-column: 1 / -1;
-    color: var(--roxo);
-    font-size: 22px;
-    font-weight: 600;
-    margin: 28px 0 18px 6px;
-}
-
-/* ===== CARDS ===== */
-.box1,
-.box2,
-.box3,
-.box4 {
-    background-color: var(--branco);
-    border-radius: 6px;
-    padding: 16px 26px;
-    min-height: 90px;
-    margin-bottom: 10px;
+.pessoa {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
+    align-items: center;
+    gap: 15px;
+}
+
+.pessoa span {
+    font-size: 35px;
+}
+
+.pessoa div {
+    flex: 1;
+}
+
+.pessoa button {
+    background: #ece3fb;
+    border: 0;
+    border-radius: 20px;
+    padding: 6px 12px;
     cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.box1:hover,
-.box2:hover,
-.box3:hover,
-.box4:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(147, 51, 234, 0.15);
+/* criar desabafo */
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    font-family: inherit;
+    font-size: 14px;
 }
 
-.box1 span,
-.box2 span,
-.box3 span,
-.box4 span {
-    font-size: 22px;
-    line-height: 1;
+.formulario textarea {
+    height: 160px;
+    resize: vertical;
 }
 
-.box1 h3,
-.box2 h3,
-.box3 h3,
-.box4 h3 {
-    color: var(--roxo);
-    font-size: 18px;
-    font-weight: 500;
-}
-
-/* ===== DESABAFOS RECENTES ===== */
-.box5 {
-    grid-column: 1 / -1;
-    background-color: var(--branco);
-    padding: 16px 28px;
-    border-radius: 4px;
-    margin: 0 6px;
-}
-
-.box5 h3 {
-    color: var(--roxo);
-    font-size: 16px;
-    font-weight: 500;
-    margin-bottom: 6px;
-}
-
-.box5 p {
-    color: var(--cinza);
-    font-size: 12px;
-    font-weight: 400;
-}
-
-/* ===== RESPONSIVO ===== */
-@media (max-width: 700px) {
-    header {
-        padding: 10px 16px;
-    }
-
-    .conteudo {
-        padding-top: 50px;
-    }
-
-    main h1 {
-        font-size: 22px;
-    }
-
-    .box {
-        grid-template-columns: 1fr;
-    }
+.formulario button {
+    width: 100%;
+    background: #ffc93c;
+    color: #5425B8;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    cursor: pointer;
 }
