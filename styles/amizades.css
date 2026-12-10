@@ -89,9 +89,11 @@ padding: 0;
     text-align: center;
 }
 /* Página selecionada */
+
 .menu nav a.user {
     background-color: #8B42E8;
 }
+
 /* Efeito ao passar o mouse */
 .menu nav a:hover {
     /* qnd passar o mouse
