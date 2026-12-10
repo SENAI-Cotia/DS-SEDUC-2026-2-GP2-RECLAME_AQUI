@@ -1,11 +1,196 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="PT-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <script src="https://kit.fontawesome.com/9b9d36c7d7.js" crossorigin="anonymous"></script>
+    <style>
+   @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Playwrite+IT+Trad:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap');
+</style>
+    <title>Perfil</title>
+      <script src="https://kit.fontawesome.com/870e23b194.js" crossorigin="anonymous"></script>
+       <link rel="stylesheet" href="../styles/perfil.css">
 </head>
+
 <body>
-    
-</body>
+    <section class="contentHeader">
+        <header>
+            <div class="logo">
+                        <img src="../img/logo.png" alt="">
+                    </div> 
+
+                    <nav class="nav-header">
+                <a href="#">🔔</a>
+                <a href="#">Meu perfil</a>
+            </nav>
+        </header>
+    </section>
+
+
+    <div class="pagina">
+
+    <input type="checkbox" id="menu-hamburguer">
+
+<label for="menu-hamburguer" class="btn-menu">
+    <i class="fa-solid fa-bars"></i>
+</label>
+ 
+ <div class="menu">
+
+    <div class="usuario">
+        <h3>
+            <i class="fa-solid fa-face-smile"></i>
+            Olá, usuário!
+        </h3>
+    </div>
+
+    <nav>
+        <a href="#" class="ativo">
+            <i class="fa-solid fa-house"></i>
+            Início
+        </a>
+        <a href="#">
+            <i class="fa-solid fa-circle-dot"></i>
+            Feed público
+        </a>
+        <a href="#">
+            <i class="fa-solid fa-plus"></i>
+            Criar desabafo
+        </a>
+        <a href="#">
+            <i class="fa-solid fa-user-plus"></i>
+            Amizades
+        </a>
+        <a href="#" class="user">
+            <i class="fa-solid fa-user"></i>
+            Meu perfil
+        </a>
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            Configurações
+        </a>
+        <a href="#">
+            <i class="fa-solid fa-bullhorn"></i>
+            Sobre nós
+        </a>
+    </nav>
+</div>  
+    <div class="conteudo">
+    <main >
+        <div class="banner">              
+            </div>
+    </main>
+
+    </div>
+    </div>
+
+    <main class="pagina">
+        <div class="box">
+                <h2>Meu perfil <i class="fa-solid fa-user"></i></h2>
+                <div class="perfil">
+                    <section class="seu-perfil">
+                    <i class="fa-regular fa-circle-user fa-4x"></i>
+
+                        <h2>Seu nome</h2>
+                        <p>@seu_usuário</p>
+                        <a href="perfileditar.html">
+                        <button class="editar">Editar perfil</button>
+                        </a>
+                    </section>
+            </div>
+        </div>
+        
+        <div class="caixa">
+            <section class="numeros">
+                <div class="numero">
+                    <strong>12</strong>
+                    <p>Publicações</p>
+                </div>
+
+                <div class="numero">
+                    <strong>6</strong>
+                    <p>Amigos</p>
+            </div>
+
+                <div class="numero">
+                    <strong>44</strong>
+                    <p>Curtidas</p>
+            </div>
+            </section>
+         </div>
+        </main>
+
+        <main class="pagina">
+
+      <section class="sobre">
+                 <h2>Sobre mim</h2>
+                <label for="descricao">Conte um pouco sobre você:</label>
+                <input type="text" id="descricao" placeholder="Escreva sobre você...">
+        </section>
+
+        <section class="publicacoes">
+            <div class="titulo">
+
+                <h2>Minhas Publicações</h2>
+                <button>Novo desabafo +</button>
+                <a href="home.html" class="voltar"></a>
+
+            </div>
+
+            <div class="card">
+                <div class="postagem">
+
+                    <p>Meu último desabafo</p>
+                    <span>Hoje foi um dia daqueles que nada deu certo...</span>
+
+                </div>
+
+                <div class="informacoes">
+
+                    <span>♡ 15 curtidas</span>
+                    <span>● 4 comentários</span>
+                    <small>17/09</small>
+
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="postagem">
+
+                    <p>Suas publicações</p>
+                    <span>Tinha gente fedendo a cc no transporte público às 07 da manhã!!..</span>
+
+                </div>
+
+                <div class="informacoes">
+
+                    <span>♡ 21 curtidas</span>
+                    <span>● 10 comentários</span>
+                    <small>15/09</small>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+                <div class="postagem">
+
+                    <p>Suas publicações</p>
+                    <span>Briguei com a minha melhor amiga, muito ruim isso...</span>
+
+                </div>
+
+                <div class="informacoes">
+
+                    <span>♡ 17 curtidas</span>
+                    <span>● 2 comentários</span>
+                    <small>13/09</small>
+
+                </div>
+            </div>
+
+        </section>
+     </main>
+
+    </body>
 </html>
