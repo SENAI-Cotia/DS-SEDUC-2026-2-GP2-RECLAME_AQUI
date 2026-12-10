@@ -163,10 +163,6 @@ header {
     width: 20px;
 }
 
-.nav-header .perfil-link {
-    color: #5425B8;
-}
-
 .nav-header {
     margin-left: auto;
     display: flex;
