@@ -103,7 +103,7 @@ body::before {
 .acoes-banner {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 15px;
 }
 
 .ajuda {
@@ -125,6 +125,22 @@ body::before {
 
 .ajuda:hover {
     transform: translateY(-3px);
+}
+
+.voltar {
+    margin-left: 45px;
+    font-size: 24px;
+    color: #5425B8;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.voltar:hover {
+    color: #8B45E8;
+    transform: translateX(-3px);
 }
 
 /* FORMULÁRIO DE DESABAFO */
