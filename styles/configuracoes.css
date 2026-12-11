@@ -111,7 +111,7 @@ body{
 .btn-menu {
     font-size: 30px;
     color: white;
-    background-color:#8B42E8;
+    background-color:#5425B8;
     cursor: pointer;
     border-radius: 5px;
 
@@ -183,7 +183,7 @@ header {
     text-decoration: none;
     white-space: nowrap;
     width: 20px;
-    color: #8B42E8;
+    color: #5425B8;
 }
 
 .nav-header {
@@ -252,9 +252,10 @@ header {
 
 footer {
     width: 100%;
-    background-color: #5425B8;
+    background-color:#5425B8;
     color: white;
-    padding: 24px 30px 10px;
+    margin-top: 60px;
+    
 }
 .Conteudo-da-footer {
     display: flex;
@@ -263,7 +264,7 @@ footer {
     gap: 20px;
 }
 .Principal-da-footer {
-    max-width: 280px;
+    margin: 13px 40px;
 }
 .Principal-da-footer h2 {
     font-size: 24px;
@@ -278,6 +279,7 @@ footer {
     line-height: 1.5;
 }
 .ajuda {
+    margin: 13px 40px;
     text-align: center;
 }
 .ajuda h3 {
@@ -308,81 +310,6 @@ footer {
     font-size: 12px;
     color: #AAAAAA;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

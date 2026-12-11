@@ -97,7 +97,7 @@
     text-align: center;
 }
 /* Página selecionada */
-.menu nav a.user {
+.menu nav a.ativo {
     background-color: #8B42E8;
 }
 /* Efeito ao passar o mouse */
@@ -196,22 +196,11 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-.feed h1 {
-    color: #5425B8;
-    font-size: 34px;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
 
-.feed h1 i {
-    font-size: 26px;
-    color: #D5C6F2;
-}
+
 
 .sub {
-    color: #6b6480;
+    color: #4527A0;
     font-size: 14px;
     font-weight: 300;
     margin: 10px 0 20px;
@@ -340,6 +329,13 @@ a.chip {
     gap: 5px;
 }
 
+h2{
+    color:#8B42E8;
+    font-size: 30px;
+}
+
+
+
 .acoes button i,
 .acoes .curtir i {
     font-size: 12px;
@@ -392,8 +388,8 @@ footer {
     width: 100%;
     background-color:#5425B8;
     color: white;
-    padding: 24px 30px 10px;
     margin-top: 60px;
+    
 }
 .Conteudo-da-footer {
     display: flex;
@@ -402,7 +398,7 @@ footer {
     gap: 20px;
 }
 .Principal-da-footer {
-    max-width: 280px;
+    margin: 13px 40px;
 }
 .Principal-da-footer h2 {
     font-size: 24px;
@@ -417,6 +413,7 @@ footer {
     line-height: 1.5;
 }
 .ajuda {
+    margin: 13px 40px;
     text-align: center;
 }
 .ajuda h3 {
