@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF4E8;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.pagina {
+     width: 100%;
+    max-width: 1032px;
+    min-height: 100vh;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 30px;
+    gap: 16px;
+    
+}
+
+.apresentacao {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 25px;
+    padding-right: 35px;
+}
+
+.texto-apresentacao {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.texto-apresentacao h1 {
+    color: #8B45E8;
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.texto-apresentacao h1 span {
+    color: #FF7139;
+}
+
+.texto-apresentacao p {
+    color: #5425B8;
+    font-size: 17px;
+    font-weight: 600;
+    max-width: 490px;
+    margin-top: 15px;
+}
+
+.botao {
+    background-color: #5425B8;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    max-width: 370px;
+    padding: 13px 20px;
+    margin-top: 32px;
+    border-radius: 17px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.botao:hover {
+    background-color: #8B45E8;
+}
+
+.imagem-apresentacao {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagem-apresentacao img {
+    width: 100%;
+    max-width: 510px;
+    height: auto;
+    object-fit: contain;
+}
+
+.voltar {
+    position: absolute; /*vc pode escolher exatamente onde um elemento vai ficar na tela*/
+    right: 0; /*diferente do margin que controla os espaços, usar esses comandos sem ele, controla apenas os elementos*/
+    top: 10%;
+    color: #5425B8;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: stretch;
+}
+
+.card {
+    min-width: 0;
+    min-height: 240px;
+    flex: 1; /*faz todos os cards dividirem o espaço igualmente, coloquei ele para não usar o grid*/
+    padding: 18px;
+    border-radius: 19px;
+    color: white;
+}
+
+.card i {
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+
+.card h2 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.provas {
+    background-color: #5425B8;
+}
+
+.intervalos {
+    background-color: #8B45E8;
+}
+
+.trabalhos {
+    background-color: #FF7139;
+}
+
+.amizades {
+    background-color: #FFC83D;
+}
+
+
+.dica {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #FFC83D;
+    color: #5425B8;
+    padding: 12px 25px;
+    border-radius: 18px;
+}
+
+.dica i {
+    font-size: 21px;
+    color: black;
+}
+
+.dica h2 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.dica p {
+    font-size: 17px;
+    font-weight: 500;
+}
+

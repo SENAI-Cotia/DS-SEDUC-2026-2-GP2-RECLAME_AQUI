@@ -1,3 +1,8 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
 *,
@@ -92,7 +97,7 @@
     text-align: center;
 }
 /* Página selecionada */
-.menu nav a.user {
+.menu nav a.ativo {
     background-color: #8B42E8;
 }
 /* Efeito ao passar o mouse */
@@ -169,6 +174,7 @@ header {
     text-decoration: none;
     white-space: nowrap;
     width: 20px;
+    color: #651bc5;
 }
 
 .nav-header {
@@ -190,22 +196,11 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-.feed h1 {
-    color: #5425B8;
-    font-size: 34px;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
 
-.feed h1 i {
-    font-size: 26px;
-    color: #D5C6F2;
-}
+
 
 .sub {
-    color: #6b6480;
+    color: #4527A0;
     font-size: 14px;
     font-weight: 300;
     margin: 10px 0 20px;
@@ -266,6 +261,10 @@ body {
     border-radius: 999px;
     padding: 5px 12px;
     cursor: pointer;
+}
+
+a.chip {
+    text-decoration: none;
 }
 
 .chip:hover {
@@ -330,6 +329,13 @@ body {
     gap: 5px;
 }
 
+h2{
+    color:#8B42E8;
+    font-size: 30px;
+}
+
+
+
 .acoes button i,
 .acoes .curtir i {
     font-size: 12px;
@@ -376,4 +382,65 @@ a:focus-visible {
 header, .feed {
     max-width: 800px;
     margin: 0 auto;
+}
+
+footer {
+    width: 100%;
+    background-color:#5425B8;
+    color: white;
+    margin-top: 60px;
+    
+}
+.Conteudo-da-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+.Principal-da-footer {
+    margin: 13px 40px;
+}
+.Principal-da-footer h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.Principal-da-footer span {
+    color: #DDA62A;
+}
+.Principal-da-footer p {
+    font-size: 14px;
+    color: #CCCCCC;
+    line-height: 1.5;
+}
+.ajuda {
+    margin: 13px 40px;
+    text-align: center;
+}
+.ajuda h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.ajuda nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.ajuda a {
+    font-size: 14px;
+    color: #CCCCCC;
+    text-decoration: none;
+}
+.ajuda a:hover {
+    color: #DDA62A;
+}
+.hr2 {
+    height: 1px;
+    border: none;
+    background-color: #414141;
+    margin: 18px 0 12px;
+}
+.fim {
+    text-align: center;
+    font-size: 12px;
+    color: #AAAAAA;
 }
