@@ -19,6 +19,7 @@ body{
     width: 100%;
     margin-top: 20px;
     margin-left: 15px;
+    
 }
 
 header {
@@ -52,7 +53,7 @@ header {
     display: flex;
     align-items: center;
     gap: 20px;
-    margin-right: 100px;
+    margin-right: 99px;
 }
 
 main{
