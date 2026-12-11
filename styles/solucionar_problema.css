@@ -57,6 +57,7 @@ body::before {
 .sino {
     font-size: 20px;
     color: #8B45E8;
+    text-decoration: none;
 }
 
 .perfil a {
@@ -65,11 +66,6 @@ body::before {
     font-weight: bold;
     text-decoration: none;
     white-space: nowrap;
-    transition: color 0.2s ease;
-}
-
-.perfil a:hover {
-    color: #FF7139;
 }
 
 /* CONTEÚDO PRINCIPAL */
